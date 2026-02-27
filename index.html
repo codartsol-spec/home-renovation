@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RenoVentures — Home Renovation & Construction Experts</title>
+    <meta name="description" content="RenoVentures delivers expert home renovation, construction, and consulting services. Quality craftsmanship, on time and on budget. Request your free consultation today.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+    <!-- ===== TOP BAR ===== -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="top-social">
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+            <div class="top-info">
+                <span><i class="far fa-clock"></i> Mon – Sat: 7:00 – 18:00</span>
+                <span><i class="fas fa-phone"></i> +1 (800) 555-0192</span>
+                <span><i class="far fa-envelope"></i> info@RenoVentures.com</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="container navbar-inner">
+            <a href="#" class="logo">
+                <span class="logo-icon">&#91;&nbsp;&#93;</span>
+                <span class="logo-text">RenoVentures</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="active">HOME</a></li>
+                <li><a href="#projects">PROJECTS</a></li>
+                <li><a href="#what-we-do">WHAT WE DO</a></li>
+                <li><a href="#about">ABOUT US</a></li>
+                <li><a href="#blog">BLOG</a></li>
+                <li><a href="#contact">CONTACT US</a></li>
+            </ul>
+            <button class="nav-search" aria-label="Search"><i class="fas fa-search"></i></button>
+        </div>
+    </nav>
+
+    <!-- ===== HERO SLIDER ===== -->
+    <section class="hero-slider" id="home">
+        <div class="slider-wrapper">
+
+            <!-- Slide 1 — Excavator / Heavy machinery -->
+            <div class="slide active" style="background-image: url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1920&q=80');">
+                <div class="slide-overlay"></div>
+                <div class="container slide-content">
+                    <p class="slide-subtitle">TRUSTED CONSTRUCTION SPECIALISTS</p>
+                    <h1 class="slide-title">Building Your Vision,<br>From the Ground Up</h1>
+                    <p class="slide-desc">From foundations to finishing touches, we deliver exceptional construction<br>and renovation results — on time, on budget, and built to last.</p>
+                    <div class="slide-btns">
+                        <a href="#contact" class="btn btn-primary">GET A FREE QUOTE</a>
+                        <a href="#what-we-do" class="btn btn-outline">OUR SERVICES</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2 — Modern home exterior -->
+            <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1529792083865-d23889753466?w=1920&q=80');">
+                <div class="slide-overlay"></div>
+                <div class="container slide-content">
+                    <p class="slide-subtitle">HOME RENOVATION EXPERTS</p>
+                    <h1 class="slide-title">Transform Your Home<br>Into a Dream Space</h1>
+                    <p class="slide-desc">Complete home renovation services tailored to your lifestyle and budget.<br>Our certified team handles every detail — so you don't have to.</p>
+                    <div class="slide-btns">
+                        <a href="#contact" class="btn btn-primary">START YOUR PROJECT</a>
+                        <a href="#projects" class="btn btn-outline">VIEW OUR WORK</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3 — Interior renovation -->
+            <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=1920&q=80');">
+                <div class="slide-overlay"></div>
+                <div class="container slide-content">
+                    <p class="slide-subtitle">PRECISION CRAFTSMANSHIP SINCE 2005</p>
+                    <h1 class="slide-title">Quality Construction,<br>Delivered with Pride</h1>
+                    <p class="slide-desc">Two decades of experience in residential and commercial construction.<br>We don't just build structures — we build lasting relationships.</p>
+                    <div class="slide-btns">
+                        <a href="#contact" class="btn btn-primary">CONSULT FOR FREE</a>
+                        <a href="#about" class="btn btn-outline">ABOUT US</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slider Controls -->
+        <button class="slider-btn slider-prev" id="sliderPrev" aria-label="Previous slide">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="slider-btn slider-next" id="sliderNext" aria-label="Next slide">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+
+        <!-- Slider Dots -->
+        <div class="slider-dots">
+            <button class="dot active" data-index="0" aria-label="Slide 1"></button>
+            <button class="dot" data-index="1" aria-label="Slide 2"></button>
+            <button class="dot" data-index="2" aria-label="Slide 3"></button>
+        </div>
+    </section>
+
+    <!-- ===== QUICK QUOTE BANNER ===== -->
+    <section class="quote-banner">
+        <div class="container quote-banner-inner">
+            <p>FAST, RELIABLE & FULLY LICENSED — WE HANDLE EVERY PROJECT, BIG OR SMALL!</p>
+            <a href="#contact" class="btn btn-dark">GET A FREE QUOTE</a>
+        </div>
+    </section>
+
+    <!-- ===== FEATURES 3-COL ===== -->
+    <section class="features-section" id="projects">
+        <div class="container features-grid">
+
+            <!-- Feature 1 -->
+            <div class="feature-card">
+                <div class="feature-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=600&q=80" alt="Project planning and blueprints">
+                    <div class="feature-img-overlay"><i class="fas fa-drafting-compass"></i></div>
+                </div>
+                <div class="feature-content">
+                    <h3 class="feature-title">PRECISION PROJECT PLANNING</h3>
+                    <p class="feature-subtitle">FREE CONSULTATION INCLUDED</p>
+                    <p class="feature-text">We begin every project with a thorough site assessment and detailed plan. Our expert team ensures every measurement, material, and milestone is mapped before a single nail is driven.</p>
+                </div>
+            </div>
+
+            <!-- Feature 2 -->
+            <div class="feature-card">
+                <div class="feature-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80" alt="Commercial construction site">
+                    <div class="feature-img-overlay"><i class="fas fa-hard-hat"></i></div>
+                </div>
+                <div class="feature-content">
+                    <h3 class="feature-title">FULL-SCALE CONSTRUCTION</h3>
+                    <p class="feature-subtitle">RESIDENTIAL & COMMERCIAL BUILDS</p>
+                    <p class="feature-text">From single-family homes to multi-storey commercial complexes, we deliver structural excellence. Our builds adhere to the highest safety codes, sustainability standards, and aesthetic goals.</p>
+                </div>
+            </div>
+
+            <!-- Feature 3 -->
+            <div class="feature-card">
+                <div class="feature-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&q=80" alt="Home renovation kitchen">
+                    <div class="feature-img-overlay"><i class="fas fa-home"></i></div>
+                </div>
+                <div class="feature-content">
+                    <h3 class="feature-title">COMPLETE HOME RENOVATION</h3>
+                    <p class="feature-subtitle">KITCHENS, BATHROOMS & BEYOND</p>
+                    <p class="feature-text">Whether it's a kitchen overhaul, bathroom remodel, or a full-home transformation, our renovation specialists bring your vision to life with premium materials and meticulous attention to detail.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FEATURED WORK ===== -->
+    <section class="featured-work" id="about">
+        <div class="container">
+            <div class="featured-work-header">
+                <h2 class="section-title-white">FEATURED PROJECTS</h2>
+                <div class="featured-controls">
+                    <button class="portfolio-btn portfolio-prev" id="portfolioPrev" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+                    <button class="portfolio-btn portfolio-next" id="portfolioNext" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+        <div class="portfolio-slider-wrap">
+            <div class="portfolio-slider" id="portfolioSlider">
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=500&q=80" alt="Modern Residential Build">
+                    <div class="portfolio-overlay"><span>Modern Residential Build</span></div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=500&q=80" alt="Kitchen Renovation">
+                    <div class="portfolio-overlay"><span>Luxury Kitchen Renovation</span></div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=500&q=80" alt="Commercial Office Build">
+                    <div class="portfolio-overlay"><span>Commercial Office Build</span></div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=500&q=80" alt="Waterfront Residence">
+                    <div class="portfolio-overlay"><span>Waterfront Residence</span></div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1523217582562-09d0def993a6?w=500&q=80" alt="Bathroom Remodel">
+                    <div class="portfolio-overlay"><span>Master Bathroom Remodel</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SERVICES + TABS ===== -->
+    <section class="services-section" id="what-we-do">
+        <div class="container services-layout">
+
+            <!-- Left: Tabs -->
+            <div class="services-tabs">
+                <ul class="tab-list" id="tabList">
+                    <li class="tab-item active" data-tab="construction">Construction</li>
+                    <li class="tab-item" data-tab="renovations">Renovations</li>
+                    <li class="tab-item" data-tab="consulting">Consulting</li>
+                    <li class="tab-item" data-tab="contractor">Contractor</li>
+                    <li class="tab-item" data-tab="architecture">Architecture</li>
+                    <li class="tab-item" data-tab="planning">Planning</li>
+                </ul>
+            </div>
+
+            <!-- Middle: Content -->
+            <div class="services-content">
+                <div class="tab-panel active" id="construction">
+                    <h3>WHAT WE OFFER</h3>
+                    <ul class="services-checklist">
+                        <li><i class="fas fa-check-square"></i> Custom residential construction</li>
+                        <li><i class="fas fa-check-square"></i> Commercial & industrial builds</li>
+                        <li><i class="fas fa-check-square"></i> Steel, timber & concrete structures</li>
+                    </ul>
+                    <p>RenoVentures delivers end-to-end construction services for homes, offices, and industrial facilities. Our licensed builders and engineers bring decades of combined experience to every project, ensuring structural integrity and design excellence from day one.</p>
+                    <p>We manage every phase of the build — procurement, site management, quality control, and final handover — so your project is completed safely, on schedule, and within budget.</p>
+                </div>
+                <div class="tab-panel" id="renovations">
+                    <h3>WHAT WE OFFER</h3>
+                    <ul class="services-checklist">
+                        <li><i class="fas fa-check-square"></i> Full home & room renovations</li>
+                        <li><i class="fas fa-check-square"></i> Kitchen & bathroom remodels</li>
+                        <li><i class="fas fa-check-square"></i> Extensions & loft conversions</li>
+                    </ul>
+                    <p>Our renovation team transforms outdated spaces into beautiful, functional environments. Whether it's modernising a kitchen, expanding a living area, or completely reimagining your home's interior, we combine premium materials with superior craftsmanship.</p>
+                    <p>Every renovation project begins with a detailed design consultation to fully understand your lifestyle needs, taste, and budget before a single wall is touched.</p>
+                </div>
+                <div class="tab-panel" id="consulting">
+                    <h3>WHAT WE OFFER</h3>
+                    <ul class="services-checklist">
+                        <li><i class="fas fa-check-square"></i> Site feasibility & assessment</li>
+                        <li><i class="fas fa-check-square"></i> Cost estimation & budgeting</li>
+                        <li><i class="fas fa-check-square"></i> Permit & compliance guidance</li>
+                    </ul>
+                    <p>Not sure where to start? Our expert construction consultants will evaluate your project scope, identify potential challenges, and provide a clear, actionable roadmap — completely free for new clients.</p>
+                    <p>We guide you through planning regulations, building codes, material selection, and contractor management so you can make confident, informed decisions at every stage.</p>
+                </div>
+                <div class="tab-panel" id="contractor">
+                    <h3>WHAT WE OFFER</h3>
+                    <ul class="services-checklist">
+                        <li><i class="fas fa-check-square"></i> General contracting services</li>
+                        <li><i class="fas fa-check-square"></i> Subcontractor coordination</li>
+                        <li><i class="fas fa-check-square"></i> On-site supervision & QC</li>
+                    </ul>
+                    <p>As your principal contractor, we take full responsibility for every aspect of your build. We manage our entire supply chain — from subcontractors and material suppliers to site inspections and compliance sign-offs.</p>
+                    <p>Our rigorous quality control process ensures every element of the project meets our standards before it meets yours. Zero shortcuts, no surprises.</p>
+                </div>
+                <div class="tab-panel" id="architecture">
+                    <h3>WHAT WE OFFER</h3>
+                    <ul class="services-checklist">
+                        <li><i class="fas fa-check-square"></i> Concept design & 3D renders</li>
+                        <li><i class="fas fa-check-square"></i> Full architectural drawings</li>
+                        <li><i class="fas fa-check-square"></i> Planning permission support</li>
+                    </ul>
+                    <p>Our in-house architectural team creates innovative, practical designs that blend aesthetic vision with engineering rigour. We produce complete working drawings, 3D visualisations, and specification documents tailored to your project.</p>
+                    <p>From initial concept sketches all the way to council approval and construction documentation, we manage the entire design process under one roof.</p>
+                </div>
+                <div class="tab-panel" id="planning">
+                    <h3>WHAT WE OFFER</h3>
+                    <ul class="services-checklist">
+                        <li><i class="fas fa-check-square"></i> Detailed project scheduling</li>
+                        <li><i class="fas fa-check-square"></i> Resource & workforce planning</li>
+                        <li><i class="fas fa-check-square"></i> Risk identification & mitigation</li>
+                    </ul>
+                    <p>A well-planned project is a successful project. Our planning specialists create comprehensive project schedules that account for every trade, delivery, and approval milestone — keeping your build on track from start to finish.</p>
+                    <p>We use industry-leading project management tools to provide real-time progress updates, so you're always in the loop, no matter where you are.</p>
+                </div>
+            </div>
+
+            <!-- Right: Promo Box -->
+            <div class="services-promo">
+                <div class="promo-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80" alt="Construction site manager">
+                </div>
+                <div class="promo-text-box">
+                    <h4>GET YOUR FREE SITE CONSULTATION</h4>
+                    <p>Have a project in mind? Our senior consultants will visit your site, assess the scope, and provide an honest, transparent quote — at no cost and with no obligation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CTA BANNER ===== -->
+    <section class="cta-banner">
+        <div class="cta-overlay"></div>
+        <div class="container cta-content">
+            <h2>FROM CONCEPT TO COMPLETION — WE DELIVER EXCELLENCE</h2>
+            <a href="#contact" class="btn btn-dark-solid">REQUEST A FREE CONSULTATION</a>
+        </div>
+    </section>
+
+    <!-- ===== CLIENTS SECTION ===== -->
+    <section class="clients-section">
+        <div class="container">
+            <h2 class="clients-title">TRUSTED BY LEADING BRANDS</h2>
+            <div class="clients-logos">
+                <div class="client-logo">
+                    <span class="logo-text-brand"><strong>BuildPro</strong><span class="logo-plus">+</span></span>
+                </div>
+                <div class="client-logo">
+                    <span class="logo-text-brand logo-bracket"><span class="logo-yellow">con</span>structis</span>
+                </div>
+                <div class="client-logo">
+                    <span class="logo-text-brand logo-giant"><strong>GIANT</strong>BUILD</span>
+                </div>
+                <div class="client-logo">
+                    <span class="logo-text-brand"><i class="fas fa-external-link-alt logo-icon-inline"></i><strong>out</strong>BOX</span>
+                </div>
+                <div class="client-logo">
+                    <span class="logo-text-brand"><i class="fas fa-bolt logo-icon-inline"></i> stormcoll</span>
+                </div>
+            </div>
+            <p class="clients-caption">join the hundreds of satisfied clients who trusted us with their most important projects</p>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer" id="contact">
+        <div class="container footer-grid">
+
+            <!-- About -->
+            <div class="footer-col">
+                <h4 class="footer-heading">ABOUT US</h4>
+                <a href="#" class="footer-logo">
+                    <span class="logo-icon logo-icon-yellow">&#91;&nbsp;&#93;</span>
+                    <span class="logo-text-white">RenoVentures</span>
+                </a>
+                <p>RenoVentures has been delivering exceptional construction and renovation services since 2005. We are a fully licensed, insured, and award-winning firm committed to quality, transparency, and lasting craftsmanship.</p>
+            </div>
+
+            <!-- Navigation -->
+            <div class="footer-col">
+                <h4 class="footer-heading">NAVIGATION</h4>
+                <ul class="footer-nav">
+                    <li><a href="#home" class="footer-link-active">Home</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#what-we-do">What We Do</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#blog">Blog</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <!-- Tags -->
+            <div class="footer-col">
+                <h4 class="footer-heading">SPECIALITIES</h4>
+                <div class="footer-tags">
+                    <a href="#" class="tag">Construction</a>
+                    <a href="#" class="tag">Renovation</a>
+                    <a href="#" class="tag">Roofing</a>
+                    <a href="#" class="tag">Interiors</a>
+                    <a href="#" class="tag">Extensions</a>
+                    <a href="#" class="tag">Consulting</a>
+                </div>
+            </div>
+
+            <!-- Recent Projects -->
+            <div class="footer-col">
+                <h4 class="footer-heading">RECENT PROJECTS</h4>
+                <ul class="footer-projects">
+                    <li><a href="#">Greenfield Family Home, Austin TX</a></li>
+                    <li><a href="#">Harbour View Commercial Complex</a></li>
+                    <li><a href="#">The Elmwood Kitchen & Bath Remodel</a></li>
+                    <li><a href="#">Riverside Office Park, Phase 2</a></li>
+                    <li><a href="#">Cedar Ridge Loft Conversion</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="container footer-bottom-inner">
+                <p>&copy; 2025 RenoVentures Construction & Renovation. All rights reserved. | Licensed & Insured</p>
+                <p class="footer-credit">Made with <span class="heart">&#10084;</span> by <a href="https://www.codart.site" target="_blank" rel="noopener">CODART<sup>&#8482;</sup></a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="searchOverlay">
+        <div class="search-overlay-inner">
+            <button class="search-close" id="searchClose" aria-label="Close search"><i class="fas fa-times"></i></button>
+            <form class="search-form" onsubmit="return false;">
+                <input type="text" placeholder="Search projects, services..." class="search-input" autofocus>
+                <button type="submit" class="search-submit" aria-label="Search"><i class="fas fa-search"></i></button>
+            </form>
+        </div>
+    </div>
+
+    <script src="home.js"></script>
+</body>
+</html>
